@@ -1,0 +1,6 @@
+[project]
+name="puppy-board"
+version="1.2.0"
+description="小狗白板：手绘、形状、文本、便签投票、图片、无限画布、框选多选/拖拽/对齐分布/复制/锁定/图层、模板、SVG/PNG/Markdown/JSON 导出"
+requires-python=">=3.9"
+dependencies=[]
